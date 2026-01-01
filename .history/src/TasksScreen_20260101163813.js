@@ -1,0 +1,14 @@
+import { useState } from "react";
+import axios from "axios";
+
+ export default function TasksScreen() {
+
+    const [tasks, setTasks] = useState([])
+    const [loading, setLoading] = useState(true)
+
+    const URL = "https://jsonplaceholder.typicode.com/todos "
+
+    const getTasks = async () => {
+        
+
+ }
